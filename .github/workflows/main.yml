@@ -22,9 +22,6 @@ jobs:
         with:
           packages: platforms;android-35 build-tools;35.0.0
 
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v4
-
       - name: Build APK
         run: ./gradlew assembleDebug
 
