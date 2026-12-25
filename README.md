@@ -2,6 +2,9 @@
 
 This is the first offline Android MVP. It is intentionally dependency-light so it can be built reliably.
 
+The app includes a polished news feed, category filters, search, saved-story controls,
+pull-to-refresh, story detail pages, sharing, and a responsive Android launcher icon.
+
 ## Current app
 - GlobalPulse branding
 - Home / Trending / category tabs (UI)

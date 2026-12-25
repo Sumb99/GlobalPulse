@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6757D9</color>
+    <color name="primary_dark">#4E3FB3</color>
+    <color name="background">#F7F8FC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="ink">#17182B</color>
+    <color name="body">#555969</color>
+    <color name="muted">#85899A</color>
+    <color name="divider">#E9EAF0</color>
+    <color name="trend">#16A078</color>
+    <color name="pill">#F0EEFF</color>
+</resources>

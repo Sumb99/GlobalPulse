@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GlobalPulse</string>
+    <string name="search">Search</string>
+    <string name="profile">Profile</string>
+    <string name="save">Save story</string>
+    <string name="share">Share story</string>
+    <string name="back">Back</string>
+    <string name="search_hint">Search stories, regions, topics...</string>
+</resources>
